@@ -1,8 +1,8 @@
 # Pillow Texts Midnight
 
 [![make.fun competition](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
-[![make.fun rank](https://make.fun/badge/lerrboyy/pillow-texts-midnight-20261218/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
-[![make.fun reward](https://make.fun/badge/lerrboyy/pillow-texts-midnight-20261218/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/lerrboyy/pillow-texts-midnight-20261218/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/lerrboyy/pillow-texts-midnight-20261218/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 
 Entry for the make.fun bounty "Your Pillow Texts You at Midnight": one short
 funny line, the midnight text a pillow would send the person sleeping on it,
